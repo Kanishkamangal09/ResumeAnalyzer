@@ -18,7 +18,7 @@ The goal is to bridge the gap between candidate preparation and automated screen
 
 ## Core Features
 
-- User authentication using Firebase (signup, login, protected routes)
+- User authentication using Pluter js
 - Resume upload and processing
 - AI-assisted evaluation and feedback generation
 - ATS-style scoring system
@@ -42,7 +42,7 @@ State Management:
 
 Backend Services:
 - Firebase Authentication
-- Firestore (optional)
+- Firestore
 
 AI Integration:
 - Puter.js
